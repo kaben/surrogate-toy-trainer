@@ -94,7 +94,7 @@ Weaknesses: files are read in filesystem order (split not guaranteed reproducibl
 - Antenna representation, XFdtd, electromagnetics; I am not a physicist or engineer.
 - The solver's physics (skipped on purpose).
 
-**Background** (my statements): lead developer of Avida from about 2000, Caltech briefly then Michigan State, evolutionary-computation knowledge about 20 years out of date; BA pure mathematics, Reed College, 1999; years of self-study of AI on a GPU server I built.
+**Background** lead developer of Avida from about 2000, Caltech briefly then Michigan State, evolutionary-computation knowledge about 20 years out of date; BA pure mathematics, Reed College, 1999; years of self-study of AI on a GPU server I built.
 
 ## References
 

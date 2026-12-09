@@ -1,6 +1,6 @@
 # Toy surrogate models demo.
 
-The MLP and PMM models demonstrated here are the kind one might to estimate fitness in an evolutionary computation to reduce cycle times.
+The MLP and PMM models demonstrated here are the kind one might to estimate fitness in evolutionary computation to reduce cycle times. Note this does not demo actual use in EC.
 
 Uses alpha/beta decay data from https://github.com/ascsn/SMLR for the demo.
 

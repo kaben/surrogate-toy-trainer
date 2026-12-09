@@ -78,7 +78,7 @@ Weaknesses: files are read in filesystem order (split not guaranteed reproducibl
 - A restart loop returning the last restart, not the best; invisible because the last happened to be best.
 - Assertions demanding another run's numbers to four digits.
 
-**Review** (`LEARNING.md`)
+**Review** in [LEARNING.md](LEARNING.md):
 - Least squares and the normal equations (could derive, rusty).
 - NumPy broadcasting and boolean indexing (avoided here).
 - Spectral theorem for Hermitian and unitary matrices; derivative of a simple eigenvalue.

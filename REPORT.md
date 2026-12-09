@@ -3,7 +3,7 @@
 ## 1. Summary
 
 - I rebuilt a procedure for training a surrogate of a simulator: load runs, split, scale, fit a baseline, train two models, measure.
-- Primary struggles: broadcasting rules in PyTorch.
+- I really struggled with this; primary difficulty was broadcasting rules in PyTorch.
 - Data: 225 published runs of a nuclear-physics solver, two inputs and one output each [Jin2025, SMLR-code]. A stand-in for the real target, an XFdtd antenna-fitness surrogate in ECLIPSE [Foreback2026]; they share only the procedure.
 - Inside the training region all models are accurate (0.1 to 3 % error). Outside they are 2 to 14 % off, and nothing measured inside predicts which model or start will be good outside.
 - I can carry out this procedure with guidance, not yet unguided; section 4 lists my mistakes.

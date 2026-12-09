@@ -1,8 +1,8 @@
 # Toy surrogate: one-page summary
 
-Kaben Nanlohy, 2026-12-09. Detail, protocol and citations: `REPORT.md`.
+Kaben Nanlohy, 2026-12-09. Detail, protocol, citations: `REPORT.md`.
 
-Over about 15 hours including breaks, with assistance from Claude, I rebuilt a surrogate-training procedure in my own code: load 225 published simulator runs (2 inputs, 1 output) [Jin2025, SMLR-code], split, scale, fit a baseline, train two models, measure. The test set lies outside the region the models trained on.
+**What I did.** Over about 15 hours, with Claude's assistance, I rebuilt a surrogate-training procedure in my own code: load 225 published simulator runs (2 inputs, 1 output) [Jin2025, SMLR-code], split, scale, fit a baseline, train two models, measure. The test set lies outside the region the models trained on. I did this with guidance (pseudocode for the models; three bugs found in review), not yet unguided.
 
 **Result** (error of the predicted output; `results/results.json`):
 
@@ -13,20 +13,20 @@ Over about 15 hours including breaks, with assistance from Claude, I rebuilt a s
 | Parametric matrix model (PMM) [Cook2025] | 0.12 % | 10.1 % | 2.4 to 10.1 % |
 
 **What it shows.**
-1. Accuracy inside the training region says nothing about accuracy outside it. The PMM start that looked best inside was the worst outside.
+1. Accuracy inside the training region does not predict accuracy outside it: the PMM start that looked best inside was the worst outside.
 2. A surrogate in an evolutionary run is asked mostly about designs outside its training data, so the real simulator must stay in the loop [Jin2005].
-3. Simple baselines are serious competitors: in Claude's reference run a degree-6 polynomial beat both models (0.7 % outside).
-4. Results must be reported per random start. First PMM figure, 0.83 %, was the best of five; my rebuild exposed that.
+3. Simple baselines compete: in Claude's reference run a degree-6 polynomial gave 0.7 % outside, better than any restart of either model.
+4. Report every random start. The first PMM figure, 0.83 %, was the best of five; my rebuild exposed that.
 
-**What it does not show.** Anything about antennas. Two smooth inputs on a full grid is the easiest case; an antenna design has many more inputs. No dataset size, run time or accuracy for an XFdtd surrogate follows from this. No GPU was needed.
+**What it does not show.** Anything about antennas. Two smooth inputs on a full grid is the easiest case; an antenna design has many more inputs. No dataset size, run time or accuracy for an XFdtd surrogate follows. No GPU was needed.
 
-**To learn next, in order.**
+**Learn next, in order.**
 1. Surrogates inside evolutionary algorithms: evolution control, false optima [Jin2005].
-2. How ECLIPSE represents an antenna and what XFdtd returns [Foreback2026, Rolla2024].
+2. How ECLIPSE represents an antenna; what XFdtd returns [Foreback2026, Rolla2024].
 3. Model tuning: hyperparameter search, regularization, mini-batches.
 4. Review: least squares, NumPy broadcasting, the spectral theorem, Adam.
 
-**Background.** Lead developer of Avida from about 2000 (evolutionary computation, about 20 years out of date). BA in pure mathematics, Reed College, 1999. Not a physicist or engineer. Several years of self-study of AI on a GPU server I built.
+**Background.** Lead developer of Avida from about 2000 (evolutionary computation, about 20 years out of date). BA in pure mathematics, Reed College, 1999. Not a physicist or engineer. Years of self-study of AI on a GPU server I built.
 
 **Open questions for the team.** Do past ECLIPSE runs keep designs and gain patterns? How long does one XFdtd run take? Should the surrogate predict fitness or the gain pattern? Who owns the surrogate work?
 

@@ -80,7 +80,7 @@ Weaknesses: files are read in filesystem order (split not guaranteed reproducibl
 
 **Review** in [LEARNING.md](LEARNING.md):
 - Least squares and the normal equations (could derive, rusty).
-- NumPy broadcasting and boolean indexing (avoided here).
+- NumPy broadcasting and boolean indexing (avoided here; also tripped several times on this in PyTorch).
 - Spectral theorem for Hermitian and unitary matrices; derivative of a simple eigenvalue.
 - Adam's update rule (outline only).
 

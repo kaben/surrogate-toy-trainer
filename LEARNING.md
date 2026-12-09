@@ -1,6 +1,6 @@
 # Things I need to study:
 
-One entry per topic: short answer, status (open, enough for now, review, skipped). Open, review and skipped entries are the gap list.
+One entry per topic: short description, status (open, enough for now, review, skipped). Open, review and skipped entries are the gap list.
 
 ## 1. Primary matrices in parametric matrix models (PMMs)
 

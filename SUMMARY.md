@@ -2,7 +2,7 @@
 
 Kaben Nanlohy, 2026-12-09. Detail, protocol, citations: `REPORT.md`.
 
-**What I did.** Over about 15 hours, with Claude's assistance, I rebuilt a surrogate-training procedure in my own code: load 225 published simulator runs (2 inputs, 1 output) [Jin2025, SMLR-code], split, scale, fit a baseline, train two models, measure. The test set lies outside the region the models trained on. I did this with guidance (pseudocode for the models; three bugs found in review), not yet unguided.
+**What I did.** Over about 15 hours, using Claude as a tutor and to help me debug, I rebuilt a surrogate-training procedure in my own code: load 225 published simulator runs (2 inputs, 1 output) [Jin2025, SMLR-code], split, scale, fit a baseline, train two models, measure. The test set lies outside the region the models trained on. I did this with guidance (pseudocode for the models; three bugs found in review), not yet unguided.
 
 **Result** (error of the predicted output; `results/results.json`):
 

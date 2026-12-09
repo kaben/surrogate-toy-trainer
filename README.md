@@ -6,4 +6,4 @@ Uses alpha/beta decay data from https://github.com/ascsn/SMLR for the demo.
 
 See [LEARNING.md](LEARNING.md) for info on what I'd need to study to feel confident using this in an actual project.
 
-See [SUMMARY.md](SUMMARY.md) for overview and [REPORT.md](REPORT.md) for findings about some limitations of PMMs/MLPs in this context.
+See [SUMMARY.md](SUMMARY.md) for overview and [REPORT.md](REPORT.md) for findings about some limitations of PMMs/MLPs in this context. There are some plots in [results](results) showing predictions and loss curves.

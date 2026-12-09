@@ -1,4 +1,4 @@
-# Things to learn
+# Things I need to study:
 
 One entry per topic: short answer, status (open, enough for now, review, skipped). Open, review and skipped entries are the gap list.
 

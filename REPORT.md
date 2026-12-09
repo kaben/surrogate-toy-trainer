@@ -41,7 +41,7 @@ Reference run (Claude's code, different split): quadratic 2.64 / 3.08 / 9.72; ML
 ## 3. Protocol
 
 ```sh
-cd /home/kaben/Work/code/kaben/surrogate-toy-mine
+cd surrogate-toy-trainer
 uv sync                          # Python 3.15, PyTorch 2.15.0 [PyTorch], NumPy, matplotlib
 uv run python src/report.py      # about 4 minutes, one CPU thread; writes results/
 ```

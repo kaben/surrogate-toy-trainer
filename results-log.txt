@@ -1,0 +1,24 @@
+quadratic: {'train': 0.028006278611332886, 'validate': 0.028740050712927095, 'test': 0.09580167743895845}
+mlp
+  seed 0: train 0.14 %, validate 0.15 %, test 9.04 % (at final step 35.40 %), best step 1800, 19.6 s
+  seed 1: train 0.16 %, validate 0.16 %, test 11.25 % (at final step 34.15 %), best step 2000, 18.2 s
+  seed 2: train 0.14 %, validate 0.20 %, test 7.40 % (at final step 17.78 %), best step 3700, 18.2 s
+  seed 3: train 0.09 %, validate 0.12 %, test 14.26 % (at final step 41.87 %), best step 4200, 18.3 s
+  seed 4: train 0.11 %, validate 0.13 %, test 10.68 % (at final step 36.68 %), best step 4600, 18.3 s
+pmm
+  seed 0: train 0.15 %, validate 0.21 %, test 8.74 % (at final step 8.74 %), best step 19700, 24.9 s
+  seed 1: train 0.11 %, validate 0.14 %, test 8.68 % (at final step 8.82 %), best step 19200, 25.7 s
+  seed 2: train 0.13 %, validate 0.20 %, test 2.60 % (at final step 2.60 %), best step 19900, 24.8 s
+  seed 3: train 0.17 %, validate 0.57 %, test 2.40 % (at final step 2.39 %), best step 19900, 25.3 s
+  seed 4: train 0.09 %, validate 0.12 %, test 10.05 % (at final step 9.92 %), best step 19500, 24.9 s
+
+model         train  validate     test   (winning restart)
+quadratic     2.80%     2.87%    9.58%
+mlp           0.11%     0.13%   10.68%
+pmm           0.09%     0.12%   10.05%
+
+wrote results/results.json, predictions.png, loss_curves.png, restart_spread.png
+
+real	3m42.509s
+user	3m47.716s
+sys	0m1.341s

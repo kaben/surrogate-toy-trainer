@@ -1,0 +1,141 @@
+{
+  "steps": 20000,
+  "restarts": 5,
+  "sizes": {
+    "train": 97,
+    "validate": 24,
+    "test": 104
+  },
+  "models": {
+    "quadratic": {
+      "parameters": 6,
+      "winner": {
+        "train": 0.028006278611332886,
+        "validate": 0.028740050712927095,
+        "test": 0.09580167743895845
+      }
+    },
+    "mlp": {
+      "parameters": 1185,
+      "winning_seed": 4,
+      "winner": {
+        "train": 0.0010587981756356624,
+        "validate": 0.001301005845642607,
+        "test": 0.10676245320017927
+      },
+      "restarts": [
+        {
+          "seed": 0,
+          "best_step": 1800,
+          "best_validate_loss": 3.436592571833604e-06,
+          "seconds": 19.6,
+          "final_step_test": 0.3540085707665626,
+          "train": 0.0014409806156394382,
+          "validate": 0.0014609286442074179,
+          "test": 0.09037227586750503
+        },
+        {
+          "seed": 1,
+          "best_step": 2000,
+          "best_validate_loss": 5.084171813598468e-06,
+          "seconds": 18.2,
+          "final_step_test": 0.3415414185143237,
+          "train": 0.0015588357161146166,
+          "validate": 0.0015533992327432186,
+          "test": 0.11247374715867696
+        },
+        {
+          "seed": 2,
+          "best_step": 3700,
+          "best_validate_loss": 9.77288228913876e-06,
+          "seconds": 18.2,
+          "final_step_test": 0.177774174853834,
+          "train": 0.0014474912522880253,
+          "validate": 0.0019767436744410915,
+          "test": 0.07400475531235375
+        },
+        {
+          "seed": 3,
+          "best_step": 4200,
+          "best_validate_loss": 3.548267480907415e-06,
+          "seconds": 18.3,
+          "final_step_test": 0.41866186355717083,
+          "train": 0.0008784068036803629,
+          "validate": 0.0012268621659447278,
+          "test": 0.14257503511435596
+        },
+        {
+          "seed": 4,
+          "best_step": 4600,
+          "best_validate_loss": 3.2070787872455845e-06,
+          "seconds": 18.3,
+          "final_step_test": 0.3668151927355935,
+          "train": 0.0010587981756356624,
+          "validate": 0.001301005845642607,
+          "test": 0.10676245320017927
+        }
+      ]
+    },
+    "pmm": {
+      "parameters": 55,
+      "winning_seed": 4,
+      "winner": {
+        "train": 0.00090560617483059,
+        "validate": 0.0012446307233781827,
+        "test": 0.10049192597474378
+      },
+      "restarts": [
+        {
+          "seed": 0,
+          "best_step": 19700,
+          "best_validate_loss": 9.644932062771039e-06,
+          "seconds": 24.9,
+          "final_step_test": 0.08740088747675305,
+          "train": 0.0015048661996546501,
+          "validate": 0.002072774389197564,
+          "test": 0.08743816742778335
+        },
+        {
+          "seed": 1,
+          "best_step": 19200,
+          "best_validate_loss": 3.3348496857957163e-06,
+          "seconds": 25.7,
+          "final_step_test": 0.08820287540213799,
+          "train": 0.001070945454252492,
+          "validate": 0.0013702871104384767,
+          "test": 0.08684861338348836
+        },
+        {
+          "seed": 2,
+          "best_step": 19900,
+          "best_validate_loss": 1.0662055424888114e-05,
+          "seconds": 24.8,
+          "final_step_test": 0.025977603234501045,
+          "train": 0.001255600689310591,
+          "validate": 0.0020112038075554583,
+          "test": 0.02599728127653058
+        },
+        {
+          "seed": 3,
+          "best_step": 19900,
+          "best_validate_loss": 0.00029682627941853565,
+          "seconds": 25.3,
+          "final_step_test": 0.02386032845499218,
+          "train": 0.0017231824392029602,
+          "validate": 0.005744238524579174,
+          "test": 0.02404449097429442
+        },
+        {
+          "seed": 4,
+          "best_step": 19500,
+          "best_validate_loss": 3.073384420518239e-06,
+          "seconds": 24.9,
+          "final_step_test": 0.09922054646276515,
+          "train": 0.00090560617483059,
+          "validate": 0.0012446307233781827,
+          "test": 0.10049192597474378
+        }
+      ]
+    }
+  }
+}

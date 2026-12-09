@@ -58,15 +58,13 @@ Weaknesses: files are read in filesystem order (split not guaranteed reproducibl
 
 ## 4. State of knowledge
 
-"Understand" means explained back or used correctly once, not secure.
-
-**Can do, shown by working code** (models written from Claude's pseudocode)
+**Can do, shown by working code**
 - Load, split and scale simulator data with training statistics; invert the scaling.
 - Fit and evaluate a least-squares baseline.
 - Write a PyTorch training loop with validation checkpointing and restarts, for an MLP and a model with an eigendecomposition inside.
 - Measure error in original units per set.
 
-**Understand after correction**
+**Understand, but required using Claude as a tutor**
 - Validation versus test set (swapped at first).
 - Loss versus reported error (conflated at first).
 - Why an outside-region test set asks a different question.
@@ -74,7 +72,7 @@ Weaknesses: files are read in filesystem order (split not guaranteed reproducibl
 - Restarts; why the winner is chosen on non-test data.
 - How a PMM turns inputs into a prediction, from one explanation at 3 AM.
 
-**Mistakes an unguided run would have shipped**
+**Mistakes**
 - Scaling each set with its own statistics.
 - An index error that NumPy broadcasting turned into wrong numbers instead of a crash (150 to 780 % error instead of 3 %); caught only because the expected answer was known.
 - A restart loop returning the last restart, not the best; invisible because the last happened to be best.

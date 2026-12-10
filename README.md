@@ -2,7 +2,8 @@
 
 The MLP and PMM models demonstrated here are the kind one might use to estimate fitness in evolutionary computation to reduce cycle times. Note this does not demo actual use in EC.
 
-Uses alpha/beta decay data from https://github.com/ascsn/SMLR for the demo.
+Uses data from [*Surrogate Models for Linear Response (SMLR)*](https://github.com/ascsn/SMLR) for demos:
+- `data/beta_decay_data_Ni_80/`: strength files and half-life tables used by SMLR project Beta-decay emulators.
 
 See [LEARNING.md](LEARNING.md) for info on what I'd need to study to feel confident using this in an actual project.
 

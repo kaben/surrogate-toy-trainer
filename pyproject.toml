@@ -1,7 +1,7 @@
 [project]
-name = "surrogate-toy-mine"
+name = "surrogate-toy-trainer"
 version = "0.1.0"
-description = "Add your description here"
+description = "Toy surrogate models demo"
 readme = "README.md"
 authors = [
     { name = "Kaben Nanlohy", email = "kaben.nanlohy@gmail.com" }
@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [project.scripts]
-surrogate-toy-mine = "surrogate_toy_mine:main"
+surrogate-toy-trainer = "surrogate_toy_trainer:main"
 
 [build-system]
 requires = ["uv_build>=0.13.8,<0.14.0"]

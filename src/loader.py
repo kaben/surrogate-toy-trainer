@@ -10,7 +10,9 @@ import re
 import numpy as np
 
 
-DATA_ROOT = Path("/home/kaben/Work/code/ascsn/SMLR")
+# Data path is `data/` relative to project root.
+DATA_ROOT = Path(__file__) / '..' / '..' / 'data'
+DATA_ROOT = DATA_ROOT.resolve()
 HALF_LIFE_Ni_80_DIR = DATA_ROOT / "beta_decay_data_Ni_80"
 beta_alpha_re = re.compile(r"half_life_Ni_80_(\d*\.\d+)_(\d*\.\d+).txt")
 SEED = 0

@@ -4,5 +4,5 @@
 
 ### `beta_decay_data_Ni_80/`: Strength files and half-life tables used by the Beta-decay emulators.
 
-Associated paper:
- > L. Jin *et al.*, “Surrogate Models for Linear Response,” 2025.  
+Associated SMLR paper for the borrowed data:
+> L. Jin *et al.*, “Surrogate Models for Linear Response,” 2025.

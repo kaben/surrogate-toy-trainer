@@ -8,7 +8,7 @@ Uses data from [*Surrogate Models for Linear Response (SMLR)*](https://github.co
 
 See [SUMMARY.md](SUMMARY.md) for overview and [REPORT.md](REPORT.md) for findings about some limitations of PMMs/MLPs in this context. (Also describes difficulties I encountered in trying to make this work; I leaned hard on advice from Claude.) There are some plots in [results](results) showing predictions and loss curves.
 
-See [LEARNING.md](LEARNING.md) for info on what I'd need to study to feel confident using this in an actual project.
+See [LEARNING.md](LEARNING.md) for info on what I think I'd need to study to feel confident using this in an actual project.
 
 ## To replicate:
 

@@ -26,7 +26,7 @@ Kaben Nanlohy, 2026-12-09. Detail, protocol, citations: `REPORT.md`.
 3. Model tuning: hyperparameter search, regularization, mini-batches.
 4. Review: least squares, NumPy broadcasting, the spectral theorem, Adam.
 
-**Background.** Lead developer of Avida from about 2000 (evolutionary computation, about 20 years out of date). BA in pure mathematics, Reed College, 1999. Not a physicist or engineer. Years of self-study of AI on a GPU server I built.
+**Background.** Lead developer of Avida for several years from about 2000 (evolutionary computation, about 20 years out of date). BA in pure mathematics, Reed College, 1999. Not a physicist or engineer. Years of self-study of AI on a GPU server I built.
 
 **Open questions for the team.** Do past ECLIPSE runs keep designs and gain patterns? How long does one XFdtd run take? Should the surrogate predict fitness or the gain pattern? Who owns the surrogate work?
 
